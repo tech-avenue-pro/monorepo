@@ -9,9 +9,9 @@ import SmallSection from "@repo/ui/design-systems/layouts/SmallSection";
 import Footer from "@repo/ui/design-systems/components/footer/Footer";
 import ServiceDetailCoaching from "@repo/ui/design-systems/components/services/service-detail-coaching/ServiceDetailCoaching";
 
-import { getServiceBySlug } from "../../content/services/getServicesContent";
-import { getFooterContent } from "../../content/footer-section/getFooterContent";
-import SecondaryNavBar from "../../SecondaryNavBar";
+import { getServiceBySlug } from "../../../content/services/getServicesContent";
+import { getFooterContent } from "../../../content/footer-section/getFooterContent";
+import SecondaryNavBar from "../../../SecondaryNavBar";
 
 interface ServicePageProps {
     params: Promise<{ slug: string }>;

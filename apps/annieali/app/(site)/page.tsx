@@ -15,13 +15,13 @@ import {
     DSButtonVariant,
 } from "@repo/ui/design-systems/DSButton";
 
-import MainNavBar from "./MainNavBar";
-import { getHeroContent } from "./content/hero-section/getHeroContent";
-import { getAboutContent } from "./content/about/getAboutContent";
-import { getApproachContent } from "./content/approach/getApproachContent";
-import { getServicesContent } from "./content/services/getServicesContent";
-import { getFooterContent } from "./content/footer-section/getFooterContent";
-import { getFAQContent } from "./content/faq/getFAQContent";
+import MainNavBar from "../MainNavBar";
+import { getHeroContent } from "../content/hero-section/getHeroContent";
+import { getAboutContent } from "../content/about/getAboutContent";
+import { getApproachContent } from "../content/approach/getApproachContent";
+import { getServicesContent } from "../content/services/getServicesContent";
+import { getFooterContent } from "../content/footer-section/getFooterContent";
+import { getFAQContent } from "../content/faq/getFAQContent";
 import HeroSectionBackgroundVisual from "@repo/ui/design-systems/components/hero-sections/background-visual/HeroSectionBackgroundVisual";
 import BackgroundImageContainer from "@repo/ui/design-systems/layouts/BackgroundImageContainer";
 import FAQSection from "@repo/ui/design-systems/components/faq/FAQSection";

@@ -24,6 +24,10 @@ export default function SecondaryNavBar() {
                     href: "#section-approach",
                 },
                 {
+                    label: "Blog",
+                    href: "/blogs",
+                },
+                {
                     label: "Book a Call",
                     href: "#contact",
                 },

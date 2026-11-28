@@ -28,6 +28,10 @@ export default function MainNavBar() {
                     href: "#services-section",
                 },
                 {
+                    label: "Blog",
+                    href: "/blogs",
+                },
+                {
                     label: "Book a Call",
                     href: "#contact",
                 },

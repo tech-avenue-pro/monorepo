@@ -1,11 +1,5 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter, Parisienne } from "next/font/google";
-import "./globals.css";
-import "@repo/styles/design-systems.css";
-import "@repo/styles/animations.css";
-import "@repo/styles/navigation.css";
-import "@repo/styles/backgrounds.css";
-import "./theme.css";
 
 const playfair = Playfair_Display({
     variable: "--font-heading",
@@ -70,7 +64,7 @@ export default function RootLayout({
     return (
         <html lang="en">
             <body
-                className={`${playfair.variable} ${inter.variable} ${parisienne.variable} antialiased ds-bg-accent`}
+                className={`${playfair.variable} ${inter.variable} ${parisienne.variable} antialiased`}
             >
                 {children}
             </body>
